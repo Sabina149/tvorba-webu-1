@@ -1,0 +1,35 @@
+.card-container {
+    display:flex;
+    flex-wrap:wrap;
+}
+.card {
+    min-width: 300px;
+    background-color: rgb(0, 136, 255)
+    border-radius: 8px¨
+    margin: 10px;
+}
+<div class="karta 1"></div>
+<img src="simpsonovi.gif">
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+<div class="karta 2"></div>
+<img src="ram-6249x_denik-galerie-800.jpg">
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+<div class="karta 3"></div>
+<img src="nihgt-run6-1-2000x1334.jpg">
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+<head>Můj životní plán></head>
+    <link rel="stylesheet" href="style.css">
+    width: 100%;
